@@ -1,5 +1,7 @@
 # FalconMedia_LinkedVariants
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/falconmedia/magento2-linked-variants.svg)](https://packagist.org/packages/falconmedia/magento2-linked-variants)
+
 Links products that are variants of each other (colour, size, scent, region, ...) and shows them on the product
 page as a row of tiles above the product options. Each tile is a plain link to the other product page, so the
 variants stay separate products with their own URL, images and stock. Built for Magento 2 / Mage-OS with a Hyvä
